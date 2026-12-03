@@ -19,7 +19,7 @@ How the three connect:
 
 ## 2. Repo Structure
 
-Repo `Bob-Elhasan/mli-digital`, four branches:
+Repo `Ly-nk-rs/MisrLife`, four branches:
 
 | Branch | Holds |
 |---|---|
@@ -101,7 +101,7 @@ Final call sits with MLI Tech. Ask first whether MLI already licenses a CMS.
 | `MLI-Demo` | Live website demo |
 | `mli-connect` | App: design system, i18n, adapters, policy servicing, eLink iframe and handshake, skin, eLink field map, embed spec |
 | `mli-connect-demo` | Live app demo |
-| `MisrLife` | Empty |
+| `MisrLife` | This repo |
 
 ## 8. Open Questions
 
