@@ -8,7 +8,7 @@ Website facelift, MLI Connect app, and Customer Portal (eLink) uplift for Misr L
 |---|---|---|
 | Website | Informative, intent capture, no buying | Informative, CMS-run: content, news, updates, Investor Relations. A client servicing channel |
 | App | The only digital sales channel | Informative but client-targeted. A client servicing channel |
-| Products | App sold five products | All products viewable on both channels. Only a few purchasable |
+| Products | App sold five products | All products viewable on both channels. Five buyable on both: Themarna, Misr Teesh, Misr Reaya w Estesmar, Teslam, Ibn Sina. On the website, buying runs inside the Customer Portal's iframe |
 | Customer Portal (eLink) | Embedded for a few services | The core of all policy requests, for current policyholders only. Uplift only, no change to its logic |
 
 How the three connect:
@@ -41,7 +41,7 @@ Shared things live on `main` and are merged into each branch, so the three never
 | 4. Portal uplift | Make eLink look and feel like MLI without changing its logic | Skin, embedded mode, handshake, DXC asks D1 to D15, MLI Tech asks M1 to M5 |
 | 5. QA and release | Design QA on MLI's builds, release approval, post-launch test | QA reports, release checklist, release approval |
 
-Phases 2, 3 and 4 run in parallel once Phase 1 is approved. Target go-live in the proposals is 1 Jan 2027. The change of direction puts that date at risk; confirm it in Phase 0.
+Phases 2, 3 and 4 run in parallel once Phase 1 is approved. Go-live stays 1 Jan 2027 (Bobby, 3 Dec 2026).
 
 ## 4. Compliance Workstream (FRA, CBE, EGX)
 
@@ -79,7 +79,7 @@ Final call sits with MLI Tech. Ask first whether MLI already licenses a CMS.
 
 ## 6. Customer Portal: Iframe And Login
 
-**Website:** "Customer Login" opens the portal as a full page, not an iframe. Simplest and safest.
+**Website:** "Customer Login" opens the portal as a full page, not an iframe. Simplest and safest. Buying one of the five products on the website opens the portal in an iframe, so eLink carries eKYC and face match.
 
 **App:** each service opens eLink inside the app on that service.
 
@@ -103,15 +103,19 @@ Final call sits with MLI Tech. Ask first whether MLI already licenses a CMS.
 | `mli-connect-demo` | Live app demo |
 | `MisrLife` | This repo |
 
-## 8. Open Questions
+## 8. Decisions And What Is Still Open
 
-1. Which products are buyable, and on which channel? MLI's 1 Dec review asked for buying on both.
-2. If the website sells, does the FRA's face-match rule apply there too? That adds a full eKYC flow to the website.
-3. Who at MLI signs off compliance?
-4. Does MLI already have a CMS or hosting constraints?
-5. One account across app, website and eLink: who is the identity provider?
-6. Will DXC take the skin and embed asks, and on what timeline and cost?
-7. Does the rename to شركة التأمين الأهلية apply at launch?
-8. Who owns IR content, and is the IPO quiet period active?
-9. Does 1 Jan 2027 still hold?
-10. Does the new app replace the current store listing (about 2.6 stars) or ship as a new one?
+| # | Question | Answer (Bobby, 3 Dec 2026) |
+|---|---|---|
+| 1 | Which products are buyable? | The five marked "Available on MLI Connect" on the demo website: Themarna, Misr Teesh, Misr Reaya w Estesmar, Teslam, Ibn Sina. All others are view only |
+| 2 | Can the website sell, and how is face match handled? | Yes, through the Customer Portal's iframe, so eLink carries eKYC and face match |
+| 3 | Who at MLI signs off compliance? | Open, for MLI |
+| 4 | CMS and hosting | Open, for MLI Tech. Lynkrs owns UI/UX, front end and marketing only |
+| 5 | Identity provider for one login | MLI |
+| 6 | DXC timeline and cost | Not Lynkrs' scope. MLI manages DXC |
+| 7 | Rename at launch? | No |
+| 8 | Investor Relations | MLI owns the content. Lynkrs owns how the pages look |
+| 9 | Go-live 1 Jan 2027 | Holds |
+| 10 | New app or current store listing? | A new app |
+
+**Lynkrs' scope:** UI/UX, front end and marketing. Compliance sign-off, CMS and hosting, identity, DXC and IR content sit with MLI. The compliance matrix and the CMS recommendation are inputs we hand MLI, not decisions we own.
